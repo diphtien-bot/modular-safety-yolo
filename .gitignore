@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+runs/
+datasets/
+_hf_upload/
+*.zip
+*.log
+.env
